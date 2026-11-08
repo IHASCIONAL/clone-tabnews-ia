@@ -1,0 +1,26 @@
+{
+  "name": "clone-tabnews-ia",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IHASCIONAL/clone-tabnews-ia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IHASCIONAL/clone-tabnews-ia/issues"
+  },
+  "homepage": "https://github.com/IHASCIONAL/clone-tabnews-ia#readme",
+  "dependencies": {
+    "next": "^16.4.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
